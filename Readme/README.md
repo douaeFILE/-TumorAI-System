@@ -8,10 +8,11 @@ TumorAI System est un système d’intelligence artificielle médical conçu pou
 Le projet ne se limite pas à la classification et à la segmentation des tumeurs cérébrales, mais intègre également un module de génération automatique de rapport médical basé sur RAG et LLM, ainsi qu’une interface web moderne pour faciliter l’utilisation du système.
 
 ---
-📥 Project Resources
+# 📥 Project Resources
 
-📁 Complete Project (Google Drive)
-https://drive.google.com/drive/folders/**[YOUR_DRIVE_LINK](https://drive.google.com/file/d/1zwFoHIZJhhOxcWYCVFr6ltM_r8Y_Q4Dp/view?usp=drive_link)**
+- 📁 **Complete Project (Google Drive):**  
+  [Download the complete TumorAI System project](https://drive.google.com/file/d/1zwFoHIZJhhOxcWYCVFr6ltM_r8Y_Q4Dp/view?usp=drive_link)
+
 
 ## 📋 Table of Contents
 
